@@ -65,15 +65,12 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/BestImageViewer/geeqie/releases/download/v3.4/geeqie-3.4.tar.xz",
-                    "sha256": "11da7a988ffae5c531f011d1efc10f8bb700fd26dc5bec6d175e7722ea6658cc",
+                    "url": "https://github.com/BestImageViewer/geeqie/releases/download/v3.5/geeqie-3.5.tar.xz",
+                    "sha256": "18c30998df3815abe534693b0499aa83ca668abb233e249ec287e025745a0cd4",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/BestImageViewer/geeqie/releases/latest",
                         "version-query": ".tag_name | sub(\"^v\"; \"\")",
-                        "versions": {
-                            ">": "2.0.1"
-                        },
                         "url-query": ".assets[] | select(.name==\"geeqie-\" + $version + \".tar.xz\") | .browser_download_url"
                     }
                 }
